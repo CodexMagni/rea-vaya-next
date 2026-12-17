@@ -1,0 +1,261 @@
+[
+  {
+    "code": "BASOTHONG",
+    "name": "Basothong",
+    "lat": -26.229715,
+    "lng": 28.01069,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "BOOMTOWN",
+    "name": "Boomtown",
+    "lat": -26.242116,
+    "lng": 27.915446,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "BOSMONT",
+    "name": "Bosmont",
+    "lat": -26.202067,
+    "lng": 27.958922,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "CARLTON_STATION",
+    "name": "Carlton Station",
+    "lat": -26.204781,
+    "lng": 28.048038,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "CHANCELLOR_HOUSE",
+    "name": "Chancellor House",
+    "lat": -26.205767,
+    "lng": 28.036123,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "CONSTITUTION_HILL",
+    "name": "Constitution Hill",
+    "lat": -26.191138,
+    "lng": 28.041231,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "CORONATIONVILLE",
+    "name": "Coronationville",
+    "lat": -26.190131,
+    "lng": 27.968107,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "DIEPKLOOF",
+    "name": "Diepkloof",
+    "lat": -26.233335,
+    "lng": 27.952509,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "DOORNFONTEIN_CAMPUS",
+    "name": "Doornfontein Campus",
+    "lat": -26.192731,
+    "lng": 28.054236,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "ELLIS_PARK_EAST_STATION",
+    "name": "Ellis Park East Station",
+    "lat": -26.194917,
+    "lng": 28.065498,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "ELLIS_PARK_NORTH",
+    "name": "Ellis Park North",
+    "lat": -26.191407,
+    "lng": 28.061589,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "FASHION_SQUARE",
+    "name": "Fashion Square",
+    "lat": -26.201077,
+    "lng": 28.050552,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "GHOST_TOWN",
+    "name": "Ghost Town",
+    "lat": -26.233986,
+    "lng": 27.946053,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "HELEN_JOSEPH_HOSPITAL",
+    "name": "Helen Joseph Hospital",
+    "lat": -26.183224,
+    "lng": 27.990521,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "JOBURG_THEATRE",
+    "name": "Joburg Theatre",
+    "lat": -26.191643,
+    "lng": 28.039616,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "JOHANNESBURG_ART_GALLERY",
+    "name": "Johannesburg Art Gallery",
+    "lat": -26.195429,
+    "lng": 28.047986,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "KLIPSPRUIT_VALLEY",
+    "name": "Klipspruit Valley",
+    "lat": -26.260866,
+    "lng": 27.890718,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "LAKEVIEW",
+    "name": "Lakeview",
+    "lat": -26.262982,
+    "lng": 27.886666,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "LIBRARY_GARDENS",
+    "name": "Library Gardens",
+    "lat": -26.204964,
+    "lng": 28.041792,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "MAVUMBI",
+    "name": "Mavumbi",
+    "lat": -26.228565,
+    "lng": 28.021456,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "MILPARK",
+    "name": "Milpark",
+    "lat": -26.183207,
+    "lng": 28.020661,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "NEW_CANADA",
+    "name": "New Canada",
+    "lat": -26.215822,
+    "lng": 27.943345,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "NOORDGESIG",
+    "name": "Noordgesig",
+    "lat": -26.228701,
+    "lng": 27.933593,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "NOORDGESIG_EXTENSION",
+    "name": "Noordgesig Extension",
+    "lat": -26.226329,
+    "lng": 27.935012,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "OLD_SYNAGOGUE",
+    "name": "Old Synagogue",
+    "lat": -26.194139,
+    "lng": 28.049806,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "ORLANDO_AMSTEL_ARENA",
+    "name": "Orlando Amstel Arena",
+    "lat": -26.232857,
+    "lng": 27.924218,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "ORLANDO_POLICE_STATION",
+    "name": "Orlando Police Station",
+    "lat": -26.23864,
+    "lng": 27.919954,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "PARKTOWN",
+    "name": "Parktown",
+    "lat": -26.185237,
+    "lng": 28.039373,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "RISSIK_STREET",
+    "name": "Rissik Street",
+    "lat": -26.202189,
+    "lng": 28.041688,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "SABC_MEDIA_PARK",
+    "name": "SABC Media Park",
+    "lat": -26.184322,
+    "lng": 28.009889,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "SOCCER_CITY",
+    "name": "Soccer City",
+    "lat": -26.231397,
+    "lng": 27.982811,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "THOKOZA_PARK",
+    "name": "Thokoza Park",
+    "lat": -26.26411,
+    "lng": 27.880657,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "UJ_KINGSWAY_CAMPUS",
+    "name": "UJ Kingsway Campus",
+    "lat": -26.181976,
+    "lng": 27.998969,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "UJ_SOPHIATOWN_RES",
+    "name": "UJ Sophiatown Res",
+    "lat": -26.182911,
+    "lng": 28.003531,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "WESTBURY",
+    "name": "Westbury",
+    "lat": -26.186809,
+    "lng": 27.976065,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "WESTGATE",
+    "name": "Westgate",
+    "lat": -26.210711,
+    "lng": 28.033964,
+    "source": "OpenStreetMap"
+  },
+  {
+    "code": "WITS_STADIUM",
+    "name": "Wits Stadium",
+    "lat": -26.185413,
+    "lng": 28.028849,
+    "source": "OpenStreetMap"
+  }
+]

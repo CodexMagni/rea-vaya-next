@@ -1,0 +1,38 @@
+# Render Blueprint for the API, matching docs/DEPLOYMENT.md ("API on Render").
+# In Render: New > Blueprint, pick this repository. You'll be asked for the
+# values marked sync: false. The database is Neon, not Render's PostgreSQL.
+services:
+  - type: web
+    name: rea-vaya-next-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci --include=dev && npx prisma generate && npm run build
+    # Migrations run here because it needs no extra service; fine with one instance.
+    startCommand: npx prisma migrate deploy && npm run start:prod
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: PUBLIC_API_URL
+        sync: false # https://<your-service>.onrender.com
+      - key: JWT_ACCESS_SECRET
+        generateValue: true
+      - key: MOCK_GATEWAY_SECRET
+        generateValue: true
+      - key: ACCESS_TOKEN_MINUTES
+        value: "15"
+      - key: REFRESH_TOKEN_DAYS
+        value: "30"
+      - key: OTP_DELIVERY
+        value: console
+      - key: PAYMENT_PROVIDER
+        value: mock
+      - key: TRANSPORT_PROVIDER
+        value: mock
+      - key: SIMULATOR_ENABLED
+        value: "true"

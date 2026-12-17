@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark defaults. The root view in app/_layout.tsx sets the chosen theme
+   (src/theme/palette.ts) over these. */
+:root {
+  --bg-deep: 18 18 20;
+  --surface: 28 28 33;
+  --surface-hover: 38 38 45;
+  --rea-blue: 59 130 246;
+  --rea-blue-dark: 37 99 235;
+  --rea-orange: 249 115 22;
+  --rea-orange-dark: 234 88 12;
+  --accent-text: 249 115 22;
+  --ink: 244 244 245;
+  --quiet: 161 161 170;
+  --success: 52 211 153;
+  --warning: 251 191 36;
+  --danger: 248 113 113;
+  --on-orange: 18 18 20;
+  --line: 255 255 255;
+}
